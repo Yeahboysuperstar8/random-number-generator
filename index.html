@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10131d" />
+    <title>Random Number Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="generator">
+      <div class="eyebrow"><span class="status-dot"></span> RANDOM NUMBER GENERATOR</div>
+      <h1>Pick a number.<br /><span>Any number.</span></h1>
+      <p class="intro">Set your range and let chance take it from here.</p>
+
+      <section class="card" aria-label="Number generator">
+        <div class="range-fields">
+          <label>
+            <span class="field-label">Minimum</span>
+            <input id="minimum" name="minimum" type="number" value="1" step="1" inputmode="numeric" />
+          </label>
+          <span class="range-divider" aria-hidden="true">to</span>
+          <label>
+            <span class="field-label">Maximum</span>
+            <input id="maximum" name="maximum" type="number" value="100" step="1" inputmode="numeric" />
+          </label>
+        </div>
+
+        <button id="generate" type="button">
+          <span>Generate number</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+
+        <div class="result" aria-label="Generated number">
+          <span class="result-label">YOUR NUMBER</span>
+          <output id="result" for="minimum maximum">—</output>
+        </div>
+      </section>
+
+      <p class="footnote">Every whole number in your range has an equal chance.</p>
+    </main>
+  </body>
+</html>
