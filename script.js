@@ -29,5 +29,5 @@ generateButton.addEventListener("click", () => {
   }
 
   message.textContent = "";
-  result.value = String(Math.floor(Math.random() * (maximum - minimum + 1)) + minimum);
+  result.textContent = String(Math.floor(Math.random() * (maximum - minimum + 1)) + minimum);
 });
